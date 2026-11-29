@@ -82,11 +82,11 @@ why investigators: grok-4.7-xhigh
 why synthesizer: claude-opus-5-5-xhigh
 reflect tooling: grok-4.7-xhigh
 reflect judgment, divergent, synthesizer: claude-opus-5-5-xhigh
-arena runners: claude-fable-5-2-high, claude-opus-5-5-high, gemini-4-carbon-high
-arena cross-judge pool: claude-opus-5-5-high, gemini-4-carbon-high
+arena runners: claude-fable-5-2-high, claude-opus-5-5-high, gemini-4-neon-xhigh
+arena cross-judge pool: claude-opus-5-5-high, gemini-4-neon-xhigh
 swarm workers: claude-opus-5-5-high
 architect runners: claude-opus-5-5-xhigh, grok-4.7-xhigh
-interrogate reviewers: claude-fable-5-2-high, claude-opus-5-5-high, gemini-4-carbon-high
+interrogate reviewers: claude-fable-5-2-high, claude-opus-5-5-high, gemini-4-neon-xhigh
 ```
 
 Overwrite `<models>` with no frontmatter: comment lines, `# budget: <label> (<effort>)`, and one `role: value` line per role. Each value is a comma-separated list of entries: `inherit-parent`, `auto`, or `<instanceId>/<model> <optionId>=<value> ...`. Split instance from model at the first `/`; model IDs may contain more slashes. Booleans are `true` and `false`. `#` starts a comment. Only write options the user chose; T3 completes omissions from the provider's current defaults. Never write role lines into `AGENTS.md`, `CLAUDE.md`, or a harness rule folder.

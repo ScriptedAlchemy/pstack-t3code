@@ -1,8 +1,8 @@
 # pstack-t3code
 
-A native T3 Code port of [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/93b916d4a1e806507e22f4716b352fa91f2b227e/pstack): skills, playbooks, principles, and agent personas, plus the custom **automate-maintainer** and **automate-team** skills.
+A native T3 Code port of [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/4d5593ed7f5d978ab643800443aad3d8c131d289/pstack): skills, playbooks, principles, and agent personas, plus the custom **automate-maintainer** and **automate-team** skills.
 
-Pinned upstream version **0.15.43**, commit `93b916d4a1e806507e22f4716b352fa91f2b227e`. Native manifest version **0.15.43-t3code.1**. The pack contains all 58 upstream skills plus the two custom skills.
+Pinned upstream version **0.15.49**, commit `4d5593ed7f5d978ab643800443aad3d8c131d289`. Native manifest version **0.15.49-t3code.1**. The pack contains all 59 upstream skills plus the two custom skills.
 
 ## Use in T3 Code
 
