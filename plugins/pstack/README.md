@@ -1,10 +1,12 @@
 # pstack for T3 Code
 
-A native T3 Code port of [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/93b916d4a1e806507e22f4716b352fa91f2b227e/pstack), pinned to version 0.15.43. Skills, playbooks, principles, and agent personas help you write less, higher quality code with rigorous verification and independent perspectives.
+A native T3 Code port of [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/4d5593ed7f5d978ab643800443aad3d8c131d289/pstack), pinned to version 0.15.49. Skills, playbooks, principles, and agent personas help you write less, higher quality code with rigorous verification and independent perspectives.
 
 T3 Code supplies `$pstack:` composer chips, absolute pack/models paths, and exact role targets in `<t3_pstack>`. Read a bundled skill directly and follow it. Delegation uses `delegate_task`; model choices come from resolved roles. Configure them with `$pstack:setup-pstack`. No separate harness plugin installation or translation file is required.
 
 Start with `$pstack:poteto-mode <task>` or `$pstack:poteto-help`. Attach the skill to each new task. Read the [guide](./docs/guide/README.md) for setup, understanding, design, building, verification, shipping, and overnight work. PR events use T3 watches; delegated work returns through completion wakes. Timed work uses scheduled tasks with explicit cleanup.
+
+`$pstack:reframe` helps name an unfamiliar problem using terms from working systems and neighboring fields. `$pstack:statechart` checks TLA+ models and compiles Lean 4 proofs into Mermaid charts with explicit rule breaks, proof gaps, and trust assumptions.
 
 Custom skills extend the upstream pack:
 
@@ -64,6 +66,7 @@ Custom skills extend the upstream pack:
 - [`$pstack:principle-type-system-discipline`](./skills/principle-type-system-discipline/SKILL.md)
 - [`$pstack:recall`](./skills/recall/SKILL.md)
 - [`$pstack:reflect`](./skills/reflect/SKILL.md)
+- [`$pstack:reframe`](./skills/reframe/SKILL.md)
 - [`$pstack:setup-pstack`](./skills/setup-pstack/SKILL.md)
 - [`$pstack:sharpen`](./skills/sharpen/SKILL.md)
 - [`$pstack:show-me-your-work`](./skills/show-me-your-work/SKILL.md)
